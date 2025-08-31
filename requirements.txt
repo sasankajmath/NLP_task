@@ -1,0 +1,5 @@
+pandas
+tqdm
+rapidfuzz
+sentence-transformers
+huggingface-hub
